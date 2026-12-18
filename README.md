@@ -49,7 +49,7 @@ The dataset included:
 
 Tool/ Method:                         Application
 
-IBM SPSS Statistics 27:               Statistical data analysis
+IBM SPSS Statistics 27 & Excel:       Statistical data analysis
 
 LimeSurvey:                           Online survey design and data collection
 
