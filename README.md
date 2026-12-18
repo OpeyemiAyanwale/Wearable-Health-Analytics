@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-Master's Thesis | Master of Public Health (MPH)
+**Master's Thesis | Master of Public Health (MPH)**
 
 Institution: Hamburg University of Applied Sciences (HAW Hamburg)
 
