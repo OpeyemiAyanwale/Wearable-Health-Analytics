@@ -82,7 +82,8 @@ Among wearable device users:
 
 4. User Motivation, Engagement, and Psychological Response
    
- - Wearable devices were associated with positive self-reported experiences, particularly motivation and accountability. The findings indicate that using a wearable is a positive experience with little risk of negative psychological effects on users.
+ - Wearable devices were associated with positive self-reported experiences, particularly motivation and accountability.
+ - The findings indicate that using a wearable is a positive experience with little risk of negative psychological effects on users.
 
 5. Technology Adoption
    
