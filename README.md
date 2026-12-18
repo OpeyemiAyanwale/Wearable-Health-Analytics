@@ -51,23 +51,17 @@ The dataset included:
 
 ## 🛠️ Tools & Analytical Methods
 
-Tool/ Method:                         Application
+| Tool / Method | Application | 
+| --- | --- 
+| IBM SPSS Statistics 27 & Excel | Statistical data analysis | 
+| LimeSurvey | Online survey design and data collection |
+| Data Cleaning | Variable transformation, labelling, and data screening | 
+| Descriptive Statistics | Frequency distributions, percentages, and demographic analysis | 
+| Cross-tabulation | Examining relationships between categorical variables | 
+| Chi-Square Test | Testing statistical associations | 
+| Fisher-Freeman-Halton Exact Test | Assessing associations where chi-square assumptions were problematic | 
+| Data Visualization| Communicating research findings through charts and tables | 
 
-IBM SPSS Statistics 27 & Excel:       Statistical data analysis
-
-LimeSurvey:                           Online survey design and data collection
-
-Data Cleaning:                        Variable transformation, labelling, and data screening
-
-Descriptive Statistics:               Frequency distributions, percentages, and demographic analysis
-
-Cross-tabulation:                     Examining relationships between categorical variables
-
-Chi-Square Test:                      Testing statistical associations
-
-Fisher-Freeman-Halton Exact Test:     Assessing associations where chi-square assumptions were problematic
-
-Data Visualization:                   Communicating research findings through charts and tables
 
 
 ## 📌 Key Findings
