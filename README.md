@@ -2,11 +2,15 @@
 
 ## 📌 Overview
 
-Master's Thesis - Master of Public Health (MPH)
-
-Project Topic: Impact Evaluation of Wearable Devices on Physical Activity and Healthy Lifestyles
+Master's Thesis | Master of Public Health (MPH)
 
 Institution: Hamburg University of Applied Sciences (HAW Hamburg)
+
+Year: 2021
+
+Author: Opeyemi Ayanwale
+
+Project Topic: Impact Evaluation of Wearable Devices on Physical Activity and Healthy Lifestyles
 
 Project Final Grade: 1.0
 
